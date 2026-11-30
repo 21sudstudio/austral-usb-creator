@@ -25,7 +25,7 @@
 | 🎮 **Complete key** | The same, plus the game packs (free Atari games, games gifted to Austral OS) | 32 GB or more, erased |
 | ✨ **Update key** | Copies an Austral OS update, nothing erased; the console offers it when plugged in | any USB drive with free space |
 
-The tool does not include Austral OS itself: download the Austral OS files (key image, game packs, updates) where the community shares them, put them in one folder, and choose that folder in the app.
+The tool does not include Austral OS itself: download the Austral OS files (key image, game packs, updates) from the [Austral OS page](https://21sudstudio.github.io/austral-os/#download), put them in one folder, and choose that folder in the app.
 
 ## Safe by design
 
