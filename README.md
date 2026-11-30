@@ -55,6 +55,10 @@ For a simple key, yes: decompress `austral-installer-….img.zst` first (7-Zip w
 2. Plug the drive into the Atari VCS (dashboard open, no game running): the console shows the new version and its notes. Or go to **System › General Settings › System Updates**.
 3. Press **A**. Do not unplug anything; the console restarts by itself at the end, your games, profiles and saves untouched.
 
+## Licence
+
+Free to use and to share unchanged, provided as is, without warranty: see [LICENSE](LICENSE).
+
 ---
 
 <p align="center">
