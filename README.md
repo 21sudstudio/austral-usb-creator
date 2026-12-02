@@ -29,7 +29,7 @@ The tool does not include Austral OS itself: download the Austral OS files (key 
 
 ## Safe by design
 
-- 🔍 **Everything checked**: the image and packs against their checksums, the update against the Austral OS signature, then the drive is read back.
+- 🔍 **Everything checked**: only official images (their checksums carry the Austral OS signature), the image and packs against their checksums, the update against the Austral OS signature, then the drive is read back.
 - 🛡️ **Your computer's disks are safe**: only USB and removable drives are listed.
 - 🔐 **For the VCS only**: game packs and updates are encrypted, they only open on an Atari VCS.
 
